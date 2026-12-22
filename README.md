@@ -17,7 +17,7 @@ Then Settings → Devices & services → Add integration → **Energy Shopper (P
 
 Setup guide: [https://github.com/pkmnct/pa-power-notifier/blob/main/docs/home-assistant.md#energy-shopper](https://github.com/pkmnct/pa-power-notifier/blob/main/docs/home-assistant.md#energy-shopper)
 
-Requires Home Assistant 2026.2.0 or newer. Version 0.1.0.
+Requires Home Assistant 2026.2.0 or newer. Version 0.1.1.
 
 This repository is generated from [pa-power-notifier](https://github.com/pkmnct/pa-power-notifier); please open
 issues and pull requests there.
